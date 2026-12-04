@@ -1,0 +1,50 @@
+Atlas TaskFlow
+
+Release Version: 1.0
+Release Date: December 4, 2026
+Author: Nicholas Chapman-Miller
+
+Major Features:
+
+Kanban board for collaborative project / task planning
+
+Project membership
+
+Task ownership
+
+Task priority
+
+Task comments
+
+Project activity logging / summary
+
+Project progress tracking
+
+Project member roles
+
+
+
+Known Issues:
+
+Slow initial load, caused by Azure
+
+
+
+Future Considerations:
+
+Merge "My Dashboard" and "My Projects" pages
+
+Switch cloud hosting service
+
+Improve input screens to match polished UI
+
+2FA
+
+Display names and profile pictures
+
+
+
+
+
+
+
